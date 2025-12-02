@@ -1,0 +1,23 @@
+version = 1
+revision = 2
+requires-python = ">=3.11"
+
+[[package]]
+name = "binref-mcp"
+version = "0.1.0"
+source = { virtual = "." }
+dependencies = [
+    { name = "zeromcp" },
+]
+
+[package.metadata]
+requires-dist = [{ name = "zeromcp", specifier = ">=1.3.0" }]
+
+[[package]]
+name = "zeromcp"
+version = "1.3.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/42/f8/7dd5446b439f83bfb55b3d10b0737a20346587eb7a73ab2b81be2fcfef29/zeromcp-1.3.0.tar.gz", hash = "sha256:694dab3572cf407271ae6c5acea92204ca1c2b6b19ee8f56d0e591a19b813295", size = 76877, upload-time = "2025-11-29T01:39:36.544Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/c0/54/513af83050d9b7a210f454ac0d4019210bd40feab553f1c61bb2b164c372/zeromcp-1.3.0-py3-none-any.whl", hash = "sha256:69b758f1c84168382c8895fc5c270e15d8c62a10a50411c3ea18243dd466da52", size = 13595, upload-time = "2025-11-29T01:39:34.742Z" },
+]
